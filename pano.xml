@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour start="node1">
+  <panorama id="node1">
+    <input leveltilesize="510" levelbias="0.400" leveltileurl="tiles/[Group 1]-DJI_0823_DJI_0851-29 images/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="3915" height="3915" levelingpitch="0" levelbiashidpi="0.400" overlap="1">
+      <level preload="0" width="3915" height="3915" predecode="0"/>
+      <level preload="0" width="1957" height="1957" predecode="0"/>
+      <level preload="0" width="978" height="978" predecode="0"/>
+      <level preload="1" width="489" height="489" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start tilt="0" fov="70" pan="0"/>
+      <min tilt="-90" fov="5" pan="0"/>
+      <max tilt="90" fov="120" pan="360"/>
+    </view>
+    <userdata description="" tags="Área de Trabalho" info="" copyright="" latitude="-14.851771" datetime="2026:02:23 04:41:41" author="" longitude="-55.757097" source="" comment="" title="DCIM\100MEDIA\DJI_0749.JPG"/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label enabled="1" borderalpha="1" textcolor="0x000000" backgroundcolor="0xffffff" bordercolor="0x000000" backgroundalpha="1" width="180" height="20" background="1" textalpha="1" wordwrap="1" border="1" borderradius="1"/>
+      <polystyle borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.2509803921568627" mode="0" handcursor="1"/>
+    </hotspots>
+    <media/>
+    <transition enabled="0" type="crossdissolve" zoomout="0" zoomfov="20" blendtime="1" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" softedge="0" zoomin="0"/>
+    <control simulatemass="1" speedwheel="1" lockedkeyboard="0" sensitivity="8" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" invertwheel="0" dblclickfullscreen="0" hideabout="0" contextfullscreen="0" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node2">
+    <input leveltilesize="510" levelbias="0.400" leveltileurl="tiles/[Group 1]-DJI_0823_DJI_0851-29 images_1/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="5019" height="5019" levelingpitch="0" levelbiashidpi="0.400" overlap="1">
+      <level preload="0" width="5019" height="5019" predecode="0"/>
+      <level preload="0" width="2509" height="2509" predecode="0"/>
+      <level preload="0" width="1254" height="1254" predecode="0"/>
+      <level preload="0" width="627" height="627" predecode="0"/>
+      <level preload="1" width="313" height="313" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start tilt="0" fov="70" pan="0"/>
+      <min tilt="-90" fov="5" pan="0"/>
+      <max tilt="90" fov="120" pan="360"/>
+    </view>
+    <userdata description="" tags="Pano2VR5" info="" copyright="" latitude="-15.586424" datetime="2026:03:04 20:51:19" author="" longitude="-56.082812" source="" comment="" title="DCIM\100MEDIA\DJI_0823.JPG"/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label enabled="1" borderalpha="1" textcolor="0x000000" backgroundcolor="0xffffff" bordercolor="0x000000" backgroundalpha="1" width="180" height="20" background="1" textalpha="1" wordwrap="1" border="1" borderradius="1"/>
+      <polystyle borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.2509803921568627" mode="0" handcursor="1"/>
+    </hotspots>
+    <media/>
+    <transition enabled="0" type="crossdissolve" zoomout="0" zoomfov="20" blendtime="1" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" softedge="0" zoomin="0"/>
+    <control simulatemass="1" speedwheel="1" lockedkeyboard="0" sensitivity="8" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" invertwheel="0" dblclickfullscreen="0" hideabout="0" contextfullscreen="0" invertcontrol="1"/>
+  </panorama>
+  <panorama id="node3">
+    <input leveltilesize="510" levelbias="0.400" leveltileurl="tiles/[Group 1]-DJI_0823_DJI_0851-29 images_2/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingroll="0" width="3915" height="3915" levelingpitch="0" levelbiashidpi="0.400" overlap="1">
+      <level preload="0" width="3915" height="3915" predecode="0"/>
+      <level preload="0" width="1957" height="1957" predecode="0"/>
+      <level preload="0" width="978" height="978" predecode="0"/>
+      <level preload="1" width="489" height="489" predecode="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="0" fovmode="0">
+      <start tilt="0" fov="70" pan="0"/>
+      <min tilt="-90" fov="5" pan="0"/>
+      <max tilt="90" fov="120" pan="360"/>
+    </view>
+    <userdata description="" tags="Pano2VR5" info="" copyright="" latitude="-15.586424" datetime="2026:03:04 21:39:56" author="" longitude="-56.082812" source="" comment="" title="DCIM\100MEDIA\DJI_0823.JPG"/>
+    <hotspots width="180" height="20" wordwrap="1">
+      <label enabled="1" borderalpha="1" textcolor="0x000000" backgroundcolor="0xffffff" bordercolor="0x000000" backgroundalpha="1" width="180" height="20" background="1" textalpha="1" wordwrap="1" border="1" borderradius="1"/>
+      <polystyle borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" backgroundalpha="0.2509803921568627" mode="0" handcursor="1"/>
+    </hotspots>
+    <media/>
+    <transition enabled="0" type="crossdissolve" zoomout="0" zoomfov="20" blendtime="1" zoomspeed="2" zoomoutpause="1" blendcolor="0x000000" softedge="0" zoomin="0"/>
+    <control simulatemass="1" speedwheel="1" lockedkeyboard="0" sensitivity="8" lockedkeyboardzoom="0" lockedmouse="0" lockedwheel="0" invertwheel="0" dblclickfullscreen="0" hideabout="0" contextfullscreen="0" invertcontrol="1"/>
+  </panorama>
+</tour>
